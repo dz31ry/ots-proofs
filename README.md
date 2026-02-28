@@ -17,14 +17,48 @@ Each `.ots` file contains:
 
 **These files do NOT contain source code, passwords, or any proprietary information.** They are pure mathematical proofs.
 
-## Proofs
+## Proofs by Product
 
-### CORTEX OS
+### CORTEX Labs — [`cortex-labs/`](cortex-labs/)
 
-| File | Project | Description | Bitcoin Blocks |
-|------|---------|-------------|---------------|
-| `cortex-v0.6-cosmos-commit.ots` | CORTEX OS v0.6 "Cosmos" | 540-agent neural orchestration architecture | 938640, 938658, 938676 |
-| `cortex-v0.6-7ug-commit.ots` | CORTEX Labs Corporate | 7 UG corporate structure | 938727 |
+Neural orchestration platform and corporate structure.
+
+| File | Description | Commit | Bitcoin Blocks | Status |
+|------|-------------|--------|---------------|--------|
+| `cortex-v0.6-cosmos-commit.ots` | v0.6 "Cosmos" architecture (540 agents, 8 planets) | `3edf0c3` | 938640, 938658, 938676 | Confirmed |
+| `cortex-v0.6-7ug-commit.ots` | 7 UG corporate structure + project registry | `63f36d7` | 938727 | Confirmed |
+
+### StudioZone — [`studiozone/`](studiozone/)
+
+Full-stack SaaS platform. Next.js 16, PostgreSQL, Stripe, Firebase.
+
+| File | Description | Commit | Status |
+|------|-------------|--------|--------|
+| `latest-commit.ots` | Latest codebase snapshot | `f03ede8` | Pending (1-2h) |
+
+### MedRecruitment — [`medrecruitment/`](medrecruitment/)
+
+Medical recruiting platform. AI sourcing, WHO compliance, MCP servers.
+
+| File | Description | Commit | Status |
+|------|-------------|--------|--------|
+| `latest-commit.ots` | Latest codebase snapshot | `6c86d01` | Pending (1-2h) |
+
+### CodeRecruitment — [`coderecruitment/`](coderecruitment/)
+
+Tech recruiting platform. Skill matching, GitHub scoring, MCP server.
+
+| File | Description | Commit | Status |
+|------|-------------|--------|--------|
+| `latest-commit.ots` | Initial skeleton | `b01b80c` | Pending (1-2h) |
+
+### VentureFlow — [`ventureflow/`](ventureflow/)
+
+Private capital and consulting platform. Next.js 16, Framer Motion, MDX.
+
+| File | Description | Commit | Status |
+|------|-------------|--------|--------|
+| `latest-commit.ots` | $200K feature expansion | `b719da9` | Pending (1-2h) |
 
 ## How to Verify
 
@@ -34,7 +68,8 @@ Anyone can independently verify these timestamps:
 
 ```bash
 pip install opentimestamps-client
-ots info cortex-v0.6-cosmos-commit.ots
+ots info studiozone/latest-commit.ots
+ots verify studiozone/latest-commit.ots   # requires Bitcoin node or web lookup
 ```
 
 ### Option B: Web Verifier
@@ -53,7 +88,7 @@ OpenTimestamps proofs are mathematically unforgeable. The Bitcoin blockchain ser
 
 ## About OpenTimestamps
 
-[OpenTimestamps](https://opentimestamps.org/) is a free, open-source project that creates verifiable timestamps using the Bitcoin blockchain. Calendar servers (finney.calendar.eternitywall.com, bob.btc.calendar.opentimestamps.org, etc.) aggregate hashes and pay the Bitcoin transaction fees.
+[OpenTimestamps](https://opentimestamps.org/) is a free, open-source project that creates verifiable timestamps using the Bitcoin blockchain. Calendar servers aggregate hashes into Merkle trees and anchor them in Bitcoin transactions — completely free for end users.
 
 ---
 
