@@ -1,0 +1,60 @@
+CORTEX OS v0.6 "Cosmos" — Solar System Manifest
+================================================
+Date        : 2026-03-08
+Author      : Tarek Bereksi-Reguig (dz31ry)
+Project     : cortex-labs.xyz
+Release     : v0.6 "Cosmos"
+
+This document anchors the CORTEX OS v0.6 "Cosmos" release — a
+1,140-agent constitutional neural orchestration platform structured
+as an 18-body solar system of autonomous AI clusters.
+
+SOLAR SYSTEM ARCHITECTURE
+--------------------------
+Zone: Inner Planets (Active — Hauptplaneten)
+  Mercury  — Finance & Treasury         (tick: 15s)
+  Venus    — Software Development       (tick: 30s)
+  Earth    — Customer Operations        (tick: 60s)
+  Mars     — Infrastructure & DevOps    (tick: 90s)
+  Jupiter  — Security & Defense         (tick: 120s)
+  Saturn   — Data & GeoINT              (tick: 180s)
+  Uranus   — R&D & Innovation           (tick: 300s)
+  Neptune  — Compliance & Governance    (tick: 600s)
+
+Zone: Kuiper Belt (Standby — Zwergplaneten)
+  Pluto    — Shadow Audit & Forensics
+  Ceres    — Resource Management
+  Eris     — Chaos Engineering
+  Orion    — Global Sync & Federation
+
+Zone: Trans-Kuiper (Extended Clusters)
+  Haumea   — Knowledge Synthesis & Cross-Domain
+  Makemake — Edge Fleet & IoT Intelligence
+  Sedna    — Deep AI & Foundation Models
+  Gonggong — Signal Processing & Anomaly Detection
+  Quaoar   — Pattern Recognition & Graph Analysis
+
+Zone: Future
+  Orcus    — Red Team & Adversarial AI (Anti-Pluto)
+
+SYSTEM METRICS
+--------------
+Total clusters      : 18 (8 active + 4 standby + 5 kuiper + 1 future)
+Total agent slots   : 1,140 (18 × 60 + 60 core)
+Seeded agents       : 783
+DB migrations       : 148
+Source merkle root  : 5b597e8e9b4738d5114dd1662c80ff39364be19cff523c6c12ca47085b1d4939
+First heartbeat     : 2026-03-04 Block #939105
+
+GOVERNING PRINCIPLES
+--------------------
+Tabaqat (Layers)  — 6 hierarchical tiers with defined authority
+Awtad   (Anchors) — Immutable stability points
+Falak   (Orbits)  — Agent isolation via message bus
+Mizan   (Balance) — Cost control and activation thresholds
+Ma'     (Water)   — Knowledge flow and learning cycles
+Zamzam  (Well)    — Data purification and ground truth
+
+This file is stamped on the Bitcoin blockchain via OpenTimestamps
+as cryptographic proof of authorship and release state.
+cortex-labs.xyz UG (in Gründung), Dortmund, Germany
